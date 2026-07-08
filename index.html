@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>יום תוכן nCode × גורניצקי — רשימת רצונות</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0e1626;
+    --ink-2:#1b2740;
+    --paper:#f7f6f2;
+    --card:#ffffff;
+    --line:#e7e4dc;
+    --muted:#5d6577;
+    --gold:#b8944d;
+    --gold-soft:#e9dcc0;
+    --accent:#2f6df0;
+    --accent-soft:#e6eefb;
+    --shadow:0 1px 2px rgba(14,22,38,.04),0 10px 30px rgba(14,22,38,.06);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Heebo',system-ui,-apple-system,'Segoe UI',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:1000px;margin:0 auto;padding:0 22px}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:
+      radial-gradient(1200px 500px at 90% -10%, rgba(184,148,77,.18), transparent 60%),
+      radial-gradient(900px 500px at -10% 10%, rgba(47,109,240,.16), transparent 55%),
+      linear-gradient(160deg,var(--ink) 0%, var(--ink-2) 100%);
+    color:#fff;
+    padding:74px 0 62px;
+    position:relative;
+    overflow:hidden;
+  }
+  .brands{
+    display:flex;align-items:center;gap:16px;
+    font-weight:800;letter-spacing:.5px;font-size:15px;
+    color:#cdd5e6;text-transform:uppercase;
+  }
+  .brands .x{color:var(--gold);font-size:18px}
+  .brands .n{color:#fff}
+  .hero h1{
+    font-size:clamp(34px,6vw,58px);
+    font-weight:900;line-height:1.08;margin:22px 0 14px;
+    letter-spacing:-.5px;
+  }
+  .hero h1 .hl{color:var(--gold)}
+  .hero .sub{
+    font-size:clamp(16px,2.4vw,20px);
+    color:#c7cfdf;max-width:620px;font-weight:400;
+  }
+  .kicker{
+    display:inline-block;font-size:13px;font-weight:700;letter-spacing:2px;
+    color:var(--gold);text-transform:uppercase;margin-bottom:6px;
+  }
+  .hero-meta{
+    margin-top:34px;display:flex;flex-wrap:wrap;gap:10px;
+  }
+  .chip{
+    background:rgba(255,255,255,.07);
+    border:1px solid rgba(255,255,255,.14);
+    padding:8px 15px;border-radius:999px;font-size:14px;font-weight:500;
+    backdrop-filter:blur(4px);
+  }
+
+  /* ---------- SECTIONS ---------- */
+  section{padding:52px 0}
+  .eyebrow{
+    display:flex;align-items:center;gap:10px;
+    font-size:13px;font-weight:800;letter-spacing:2px;
+    color:var(--gold);text-transform:uppercase;margin-bottom:10px;
+  }
+  .eyebrow::before{content:"";width:26px;height:2px;background:var(--gold);display:inline-block}
+  h2{font-size:clamp(24px,3.4vw,32px);font-weight:800;letter-spacing:-.4px;margin-bottom:8px}
+  .lead{color:var(--muted);font-size:17px;max-width:720px;margin-bottom:26px}
+
+  /* ---------- BRING GRID ---------- */
+  .bring{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .bring .col{
+    background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:24px;box-shadow:var(--shadow);
+  }
+  .bring .col h3{
+    font-size:18px;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:9px;
+  }
+  .bring .col.gornitzky h3{color:var(--gold)}
+  .bring .col.ncode h3{color:var(--accent)}
+  .bring ul{list-style:none}
+  .bring li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:15.5px;color:#2b3346}
+  .bring li:last-child{border-bottom:none}
+  .bring li::before{content:"—";color:var(--gold);margin-left:8px;font-weight:700}
+  .ncode li::before{color:var(--accent)}
+
+  .interests{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+  .interest{
+    padding:20px 22px;border-radius:16px;font-size:15.5px;
+  }
+  .interest.g{background:var(--gold-soft);border:1px solid #dccaa2}
+  .interest.n{background:var(--accent-soft);border:1px solid #cfe0fb}
+  .interest b{display:block;font-size:13px;letter-spacing:1px;text-transform:uppercase;margin-bottom:6px}
+  .interest.g b{color:#8a6d2e}
+  .interest.n b{color:#1f4fb8}
+
+  /* ---------- AUDIENCE CALLOUT ---------- */
+  .audience{
+    background:var(--ink);color:#e8ecf5;border-radius:20px;padding:34px 32px;
+    position:relative;overflow:hidden;
+  }
+  .audience::after{
+    content:"";position:absolute;left:-40px;top:-40px;width:220px;height:220px;
+    background:radial-gradient(circle,rgba(184,148,77,.25),transparent 70%);
+  }
+  .audience h2{color:#fff}
+  .audience p{color:#c3cbdc;font-size:17px;max-width:760px;position:relative}
+  .audience .punch{color:var(--gold);font-weight:700}
+
+  /* ---------- TABLES ---------- */
+  .table-scroll{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow)}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px;min-width:560px}
+  thead th{
+    background:var(--ink);color:#fff;font-weight:700;text-align:right;
+    padding:14px 16px;font-size:14px;letter-spacing:.3px;white-space:nowrap;
+  }
+  tbody td{padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top;color:#2b3346}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:nth-child(even){background:#faf9f5}
+  td b{color:var(--ink)}
+  .pri{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:700;white-space:nowrap}
+  .pri.high{background:#e4f4ea;color:#1c7a44}
+  .pri.mid{background:#fdf0dd;color:#a06a1a}
+  .num{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:26px;height:26px;border-radius:8px;background:var(--accent-soft);
+    color:var(--accent);font-weight:800;font-size:14px;
+  }
+
+  /* ---------- AGENDA ---------- */
+  .agenda{display:flex;flex-direction:column;gap:0}
+  .slot{
+    display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:start;
+    padding:18px 0;border-bottom:1px solid var(--line);
+  }
+  .slot:last-child{border-bottom:none}
+  .slot .time{
+    font-weight:800;color:var(--gold);font-size:15px;
+    display:flex;align-items:center;gap:8px;
+  }
+  .slot .time::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--gold);flex:none}
+  .slot .body h4{font-size:17px;font-weight:700;margin-bottom:2px}
+  .slot .body span{color:var(--muted);font-size:14.5px}
+  .slot.optional .body h4::after{
+    content:"רשות";font-size:11px;font-weight:700;color:#a06a1a;background:#fdf0dd;
+    padding:2px 8px;border-radius:999px;margin-right:8px;vertical-align:middle;
+  }
+
+  /* ---------- COORDINATION ---------- */
+  .coord{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .coord .item{
+    background:var(--card);border:1px solid var(--line);border-radius:14px;
+    padding:18px 20px;font-size:15.5px;box-shadow:var(--shadow);color:#2b3346;
+  }
+  .coord .item b{display:block;color:var(--accent);font-size:14px;margin-bottom:4px}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--ink);color:#8b93a7;text-align:center;padding:34px 20px;font-size:14px}
+  footer .brands{justify-content:center;margin-bottom:8px}
+
+  @media(max-width:720px){
+    .bring,.interests,.coord{grid-template-columns:1fr}
+    .slot{grid-template-columns:110px 1fr;gap:12px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="brands"><span class="n">nCode</span><span class="x">✕</span><span>גורניצקי</span></div>
+    <span class="kicker" style="margin-top:20px">רשימת רצונות · Wishlist</span>
+    <h1>יום תוכן <span class="hl">ליזמים</span><br>לקהילת nCode</h1>
+    <p class="sub">מסמך עבודה לקראת יום פרונטלי משותף — כדי שתוכלו להביא רעיונות, מרצים ואורחים שמדברים בדיוק לכאב של הקהל שלנו.</p>
+    <div class="hero-meta">
+      <span class="chip">יום פרונטלי אחד</span>
+      <span class="chip">הרצאות קצרות + נטוורקינג</span>
+      <span class="chip">קהילת יזמים צעירה ורעבה</span>
+    </div>
+  </div>
+</header>
+
+<section id="background">
+  <div class="wrap">
+    <div class="eyebrow">רקע</div>
+    <h2>על מה מדובר</h2>
+    <p class="lead">יום פרונטלי אחד לקהילת nCode: סדרת הרצאות קצרות וזמן נטוורקינג. חוויה שנשארת בזיכרון — לא כנס יבש.</p>
+
+    <div class="bring">
+      <div class="col gornitzky">
+        <h3>◆ גורניצקי מביאים</h3>
+        <ul>
+          <li>מקום, אוכל, לוגיסטיקה</li>
+          <li>חלק מהמרצים והאורחים מהרשת שלכם</li>
+          <li>מפגש "חוק ורגולציה ליזם" מטעם המשרד</li>
+        </ul>
+      </div>
+      <div class="col ncode">
+        <h3>◆ nCode מביאה</h3>
+        <ul>
+          <li>הקהילה — סטודנטים ובוגרים פעילים</li>
+          <li>חלק מהמרצים + הפקת התוכן וזרימת היום</li>
+          <li>דובר מהבית — סיפור הצלחה / הנהלה</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="interests">
+      <div class="interest g">
+        <b>האינטרס של גורניצקי</b>
+        חשיפה לקהל יזמים צעיר ורעב, נוכחות ובניית תודעה, ומיצוב המשרד כבית ליזמים.
+      </div>
+      <div class="interest n">
+        <b>האינטרס של nCode</b>
+        לוקיישן איכותי ותוכן ברמה גבוהה לקהילה.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="audience">
+  <div class="wrap">
+    <div class="audience">
+      <div class="eyebrow">הקהל</div>
+      <h2>מי הסטודנטים של nCode</h2>
+      <p>יזמים בתחילת הדרך שבונים מוצרי SaaS בעזרת AI ו-vibe coding. רובם בונים לבד או בצוות קטן, בוטסטראפ, בלי גיוס. את חלק ה"לבנות מוצר" ה-AI כבר פתר להם — <span class="punch">הכאב האמיתי הוא מה עושים אחרי שיש מוצר:</span> איך מביאים לקוחות, איך מתמחרים, איך מספרים את הסיפור, ואיך שורדים את הדרך.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pains">
+  <div class="wrap">
+    <div class="eyebrow">מיפוי צרכים</div>
+    <h2>איפה הם נתקעים</h2>
+    <p class="lead">המפה שמכוונת את התוכן. כל שורה כאן היא הזדמנות למפגש שמדבר בדיוק לנקודה.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>תחום</th><th>הכאב האמיתי</th><th>מה היו רוצים לשמוע</th></tr></thead>
+        <tbody>
+          <tr><td><b>רכישת לקוחות / צמיחה</b></td><td>"בניתי מוצר, אין לי מושג איך מביאים משתמש ראשון"</td><td>go-to-market לבוטסטראפ — ערוצים, דיסטריביושן, לקוחות ראשונים בלי תקציב</td></tr>
+          <tr><td><b>השראה ומיינדסט</b></td><td>"אני לבד, זה קשה, מאיפה מביאים כוח להמשיך"</td><td>פאונדר מוכר שמספר את המסע האמיתי — הנפילות, לא רק הכותרות</td></tr>
+          <tr><td><b>חזון וטיימינג</b></td><td>"לאן כל זה הולך? אני בונה על משהו שיישאר רלוונטי?"</td><td>חזון AI — לאן העולם הולך, איפה ההזדמנויות בשנים הקרובות</td></tr>
+          <tr><td><b>חוק ורגולציה</b></td><td>"צריך חברה? הסכם מייסדים? מה עם התנאים באתר? IP?"</td><td>הבסיס המשפטי שכל יזם חייב — מטעם גורניצקי</td></tr>
+          <tr><td><b>סטוריטלינג ומיתוג</b></td><td>"המוצר טוב אבל אף אחד לא מבין למה זה חשוב"</td><td>איך מספרים סיפור, קופי, ובניית מותג אישי / tagline</td></tr>
+          <tr><td><b>כסף וגיוס (רשות)</b></td><td>"מתי כן שווה לגייס? איך משקיע מסתכל עליי?"</td><td>נקודת מבט של משקיע — מה עושה סטארטאפ ראוי להשקעה</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="content">
+  <div class="wrap">
+    <div class="eyebrow">הליבה</div>
+    <h2>התכנים שנרצה ביום</h2>
+    <p class="lead">אלה סוגי התוכן שאנחנו רוצים — לא שמות ספציפיים. אתם מכירים את הרשת שלכם ותביאו את מי שמתאים.</p>
+    <div class="table-scroll">
+      <table>
+        <thead><tr><th>#</th><th>סוג</th><th>הנושא</th><th>מה נרצה שייתן</th><th>פרופיל דובר</th><th>עדיפות</th></tr></thead>
+        <tbody>
+          <tr><td><span class="num">1</span></td><td>פרקטי</td><td><b>go-to-market / רכישת לקוחות</b></td><td>כלים אמיתיים להביא לקוחות ראשונים בלי תקציב</td><td><b>בעדיפות פאונדר בוטסטראפ</b> שצמח בלי גיוס. לא פוסל מגייס — אבל זה שיווק מסוג אחר</td><td><span class="pri high">גבוהה</span></td></tr>
+          <tr><td><span class="num">2</span></td><td>השראה</td><td><b>פאונדר מוכר</b></td><td>סיפור מסע אמיתי — נופל, קם, ממשיך. הדלק הרגשי של היום</td><td>שם מוכר שהקהל מכיר ומתחבר אליו</td><td><span class="pri high">גבוהה</span></td></tr>
+          <tr><td><span class="num">3</span></td><td>חזון</td><td><b>חזון AI — לאן העולם הולך</b></td><td>עתידנות, חדשנות, איפה ההזדמנויות. לפתוח את הראש</td><td>דמות עם ראייה רחבה על AI ועל השוק</td><td><span class="pri high">גבוהה</span></td></tr>
+          <tr><td><span class="num">4</span></td><td>ידע</td><td><b>חוק ורגולציה ליזם</b></td><td>הבסיס המשפטי שכל יזם חייב — חברה, מייסדים, IP, תנאי שימוש</td><td><b>מטעם גורניצקי</b></td><td><span class="pri high">גבוהה</span></td></tr>
+          <tr><td><span class="num">5</span></td><td>מיומנות</td><td><b>סטוריטלינג, קופי ומיתוג</b></td><td>איך לספר את הסיפור, לבנות tagline, מותג אישי שנצמד</td><td>מומחה סטוריטלינג / ברנדינג / קופי</td><td><span class="pri high">גבוהה</span></td></tr>
+          <tr><td><span class="num">6</span></td><td>כסף</td><td><b>נקודת מבט של משקיע</b></td><td>איך משקיע קורא סטארטאפ, מתי כן שווה לגייס</td><td>משקיע — למשל גיא קצוביץ' (חבר קרוב, שגם חיבר בינינו)</td><td><span class="pri mid">בינונית · רשות</span></td></tr>
+          <tr><td><span class="num">7</span></td><td>בית</td><td><b>דובר מ-nCode</b></td><td>לסגור את המעגל — סיפור הצלחה מהקהילה / הנהלת nCode</td><td>Ben / Dor / מנהל קהילה / סטודנט שהצליח</td><td><span class="pri high">גבוהה</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="agenda">
+  <div class="wrap">
+    <div class="eyebrow">מבנה היום</div>
+    <h2>הצעת לוז — שלד לדיון</h2>
+    <p class="lead">נקודת פתיחה בלבד. נחליט יחד על סדר, אורכים וכמה מפגשים בפועל (הצעה: 30–45 דק' למפגש).</p>
+    <div class="agenda">
+      <div class="slot"><div class="time">פתיחה</div><div class="body"><h4>ברוכים הבאים + על שיתוף הפעולה</h4><span>nCode + גורניצקי</span></div></div>
+      <div class="slot"><div class="time">מפגש 1</div><div class="body"><h4>פאונדר מוכר — סיפור המסע (השראה)</h4><span>אורח</span></div></div>
+      <div class="slot"><div class="time">מפגש 2</div><div class="body"><h4>go-to-market — רכישת לקוחות לבוטסטראפ</h4><span>אורח</span></div></div>
+      <div class="slot"><div class="time">הפסקה</div><div class="body"><h4>קפה + נטוורקינג</h4><span>—</span></div></div>
+      <div class="slot"><div class="time">מפגש 3</div><div class="body"><h4>חזון AI — לאן העולם הולך</h4><span>אורח</span></div></div>
+      <div class="slot"><div class="time">צהריים</div><div class="body"><h4>ארוחה + נטוורקינג</h4><span>גורניצקי מארחים</span></div></div>
+      <div class="slot"><div class="time">מפגש 4</div><div class="body"><h4>חוק ורגולציה ליזם</h4><span>גורניצקי</span></div></div>
+      <div class="slot"><div class="time">מפגש 5</div><div class="body"><h4>סטוריטלינג, קופי ומיתוג</h4><span>אורח</span></div></div>
+      <div class="slot optional"><div class="time">מפגש 6</div><div class="body"><h4>נקודת מבט של משקיע</h4><span>גיא קצוביץ' / אחר</span></div></div>
+      <div class="slot"><div class="time">סגירה</div><div class="body"><h4>דובר מ-nCode + סיכום</h4><span>nCode</span></div></div>
+      <div class="slot"><div class="time">נטוורקינג</div><div class="body"><h4>מינגלינג חופשי</h4><span>הכל</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="coordination">
+  <div class="wrap">
+    <div class="eyebrow">הצעדים הבאים</div>
+    <h2>מה נתאם יחד</h2>
+    <div class="coord">
+      <div class="item"><b>מרצים</b>כמה אתם מביאים ומאיזה נושאים — ואיזה אנחנו משלימים.</div>
+      <div class="item"><b>תאריך והיקף</b>תאריך יעד וכמות משתתפים משוערת — כדי להתאים אוכל ומקום.</div>
+      <div class="item"><b>אורך מפגשים</b>הצעה: 30–45 דק' להרצאה, עם אוויר לנטוורקינג.</div>
+      <div class="item"><b>תיעוד</b>צילום היום — נכס שיווקי לשני הצדדים.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="brands"><span style="color:#fff">nCode</span><span style="color:var(--gold)">✕</span><span>גורניצקי</span></div>
+  יום תוכן משותף · מסמך עבודה
+</footer>
+
+</body>
+</html>
